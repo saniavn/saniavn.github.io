@@ -148,6 +148,54 @@
             </div>
           </div>
           <div class="details-container color-container">
+            <div class="article-container recommender-carousel">
+              <img
+                src="./assets/recom2.png"
+                alt="Recommender Lab main view"
+                class="project-img active"
+              />
+              <img
+                src="./assets/recom1.png"
+                alt="Recommender Lab second view"
+                class="project-img"
+              />
+              <button type="button" class="carousel-arrow prev"
+                aria-label="Previous image" onclick="changeImage(this, -1)">
+                &#10094;
+              </button>
+              <button type="button" class="carousel-arrow next"
+                aria-label="Next image" onclick="changeImage(this, 1)">
+                &#10095;
+              </button>
+            </div>
+            <h2 class="experience-sub-title project-title">Recommender Lab</h2>
+            <p class="project-description">
+An interactive tool that demystifies recommender systems by simulating how platforms like YouTube, TikTok, and Instagram recommend content, while introducing exploration vs. exploitation and content-based vs. collaborative filtering.            </p>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href = 'https://github.com/'"
+              >
+                Github
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="
+                  location.href = 'https://banditexplorer.pythonanywhere.com/'
+                "
+              >
+                Live Demo
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href = ''"
+              >
+                Paper
+              </button>
+            </div>
+          </div>
+
+          <div class="details-container color-container">
             <div class="article-container">
               <img
                 src="./assets/wordembedding.png"
